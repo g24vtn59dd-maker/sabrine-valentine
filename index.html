@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Will you be my Valentine?</title>
+  <style>
+    body {
+      background: #fce4ec;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #e91e63;
+    }
+    button {
+      font-size: 18px;
+      padding: 12px 25px;
+      border-radius: 30px;
+      border: none;
+      cursor: pointer;
+      margin: 10px;
+    }
+    #yes {
+      background: #e91e63;
+      color: white;
+    }
+    #no {
+      background: #ddd;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Sabrine, will you be my Valentine? 💕</h1>
+    <button id="yes" onclick="yesClicked()">Yes 💖</button>
+    <button id="no" onmouseover="moveNo()">No 🙄</button>
+  </div>
+
+  <script>
+    function moveNo() {
+      const no = document.getElementById("no");
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight - 100);
+      no.style.left = x + "px";
+      no.style.top = y + "px";
+    }
+
+    function yesClicked() {
+      document.body.innerHTML = "<h1 style='color:#e91e63;text-align:center;margin-top:40vh;'>Yay! 💘 I knew you’d say yes 😍</h1>";
+    }
+  </script>
+
+</body>
+</html>
